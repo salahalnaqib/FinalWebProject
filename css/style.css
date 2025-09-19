@@ -1,0 +1,463 @@
+
+/* عام */
+body {
+  min-height: 100vh;
+  margin: 0;
+
+
+}
+  /* font-family: Arial, sans-serif;
+  margin: 0;
+  direction: rtl;
+  background-color: #7dc3d460;
+} */
+
+/* رؤوس وتذييل والقائمة */
+header, nav, footer {
+  background-color: #1b5465ef;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+
+
+
+.photo-bio{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px
+} 
+
+
+
+@media screen and (max-width: 768px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+
+
+
+
+
+
+/* 1. Reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/*متغير الالوان */
+:root {
+  --dark-blue: #003366;
+  --deep-orange: #d35400;
+  --light-card: #689f9ffa;
+  --text-color: #f2f7f7;
+  --accent: #f39c12;
+
+}
+
+
+
+
+
+
+
+
+
+
+body {
+  background-color: var(--dark-blue);
+  color: var(--text-color);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  direction: rtl;
+  line-height: 1.6;
+  min-height: 100vh; 
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+/* 4.  الرأس  */
+header {
+  background-color: var(--deep-orange); 
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+
+
+
+header h1 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+
+
+nav ul {
+  list-style: none;
+  display: inline-flex;
+  gap: 1rem;
+}
+
+
+
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+
+
+
+
+nav a:hover,
+nav a.active {
+  background-color: var(--accent);
+  color: #003366;
+}
+
+
+
+/* 5. المحتوى الرئيسي */
+.container {
+  flex: 1;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 1.5rem;
+}
+
+
+
+/* 6. البطاقات */
+/* .card {
+  background-color: var(--light-card);
+  border-radius: 8px;
+  padding: 1.5rem;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+} */
+
+
+
+
+
+.footer{
+  background-color: #f0f4f6;
+  color: wheat;
+  padding: 20px;
+  max-width: 100%;
+  overflow: space-around;
+  /* flex-wrap: wrap; */
+}
+
+
+
+
+.footer-images{
+  display: flex;
+  justify-content: space-around;
+  /* gap: 20px; */
+  flex-wrap: wrap ;
+}
+
+
+
+.footer-images.img{
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 600px) {
+  .footer-images {
+    flex-direction: column;
+  }
+}
+
+.footer-images {
+    width: 100%;
+    margin: 10px 0;
+}
+
+}
+
+
+
+.flex-about{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+}
+
+
+
+.flex-about{
+   display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  justify-content: center; 
+
+ 
+}
+
+
+
+.main-content {
+  border: 3px solid #feb47b;
+  border-radius: 10px;
+
+}
+
+
+
+/* Login Form */
+form {
+  display: block;
+  margin: 20px auto;
+  max-width: 300px;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+
+
+
+
+form label {
+  display: block;
+  margin: 10px 0 5px;
+  color: #ffffff;
+}
+
+
+
+
+form input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+
+
+form button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #ff7e5f;
+  border: none;
+  border-radius: 5px;
+  color: #b9bed6ca;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+
+
+
+form button:hover {
+  background: #feb47b;
+}
+
+
+
+
+/* Lists  */
+ul li {
+  margin: 10px 0;
+}
+
+
+
+ul li i {
+  margin-left: 10px;
+  color: #ff7e5f;
+}
+
+ Footer 
+footer {
+  background: #5486ab;
+  color: #bab2b2c3;
+  text-align: center;
+  padding:0px;
+  /* width: 100%; */
+  
+
+}
+
+
+
+
+
+
+.card {
+  background-color: var(--light-card);
+  border-radius: 8px;
+  padding: 1.5rem;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+
+/* .skill-list{
+   transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}  */
+
+
+
+/*
+.card h2 {
+   margin-bottom: 1rem;
+  color: var(--accent);
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--accent);
+  display: inline-block; 
+}*/
+
+
+
+/* 7. قوائم المهارات */
+.skill-list {
+  /* list-style: none;*/    list-style-type: none;
+}
+
+
+
+
+
+.skill-list li {
+  position: relative;
+  padding-left: 0.5rem;
+  margin-bottom: 0.6rem;
+  transition: color 3.3s;
+}
+
+
+
+
+
+
+  .skill-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+} 
+
+
+
+.skill-list li:hover {
+  color: #fff;
+} 
+
+
+/* 8. قسم النبذة */
+.bio {
+ grid-column: 1 /0 ;
+  text-align: 1 ;
+  font-style: italic;
+  color: #040101e6; 
+} 
+
+
+.profile-container-quarter:hover{
+  background-color: rgb(red, rgb(38, 98, 38), blue);
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  border: 2px solid #333;
+  z-index: 100;
+}
+
+
+
+/* 9. التذييل */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #002244;
+  color: #aaa;
+}
+
+
+
+
+
+.card-bid {
+  border: 3px solid #feb47b;
+  border-radius: 10px;
+
+}
+
+
+
+
+
+
+
+
+/* تنسيق النموذح Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border: 2px solid #333;
+  z-index: 1000;
+}

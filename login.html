@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول – السيرة الذاتية</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>تسجيل الدخول</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="about.html">نبذة عني</a></li>
+      <li><a href="skills.html">المهارات</a></li>
+      <li><a href="contact.html">تواصل معنا</a></li>
+      <li><a href="login.html" class="active">تسجيل الدخول</a></li>
+    </ul>
+  </nav>
+
+  <form onsubmit="return validateForm()">
+    <label>اسم المستخدم:</label>
+    <input type="text" id="username" required>
+    <label>كلمة المرور:</label>
+    <input type="password" id="password" required>
+    <button type="submit">دخول</button>
+  </form>
+
+  <script>
+    function validateForm() {
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+      if (user.length < 3 || pass.length < 6) {
+        alert("يرجى إدخال بيانات صحيحة");
+        return false;
+      }
+      return true;
+    }
+  </script>
+
+  <footer>
+    <p>© 2025 صلاح النقيب</p>
+  </footer>
+</body>
+</html>
